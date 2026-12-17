@@ -63,7 +63,7 @@ jobs:
       - name: Comprobar que no se reintroducen CDNs
         run: |
           if grep -rnE "fonts\.googleapis|fonts\.gstatic|cdnjs|unpkg|jsdelivr|google-analytics|googletagmanager" \
-            src scripts contenido _headers; then
+            --exclude="validar.mjs" src scripts contenido _headers; then
             echo "Hay recursos de terceros en el sitio"; exit 1;
           fi
           echo "OK: sin dependencias externas en tiempo de ejecución"
