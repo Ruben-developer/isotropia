@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Isotropía">
+  <rect width="64" height="64" fill="#F3EEE5"/>
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#12100E" stroke-width="2"/>
+  <g stroke="#12100E" stroke-width="2.4" stroke-linecap="square">
+    <path d="M14 46 44 18M37 18h8v8"/>
+    <path d="M18 18 48 44M40 45h9v-9"/>
+  </g>
+  <circle cx="32" cy="32" r="6" fill="#D6331F"/>
+  <g stroke="#12100E" stroke-width="1.5">
+    <path d="M32 2v6M32 56v6M2 32h6M56 32h6"/>
+  </g>
+</svg>

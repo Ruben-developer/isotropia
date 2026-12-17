@@ -1,0 +1,33 @@
+:root {
+  --papel: #F3EEE5;
+  --papel-2: #E7DFD2;
+  --papel-claro: #FBF8F2;
+  --tinta: #12100E;
+  --tinta-2: #2A2621;
+  --senal: #D6331F;
+  --senal-tinta: #A32617;
+  --gris: #8A8275;
+  --suave: #6E6A5E;
+  --linea: rgba(18, 16, 14, 0.16);
+  --linea-fuerte: rgba(18, 16, 14, 0.38);
+  --linea-clara: rgba(243, 238, 229, 0.22);
+
+  --fuente-titular: "Nimbus Sans Narrow", "Liberation Sans Narrow", "Arial Narrow", "Helvetica Neue", sans-serif;
+  --fuente-texto: "C059", "Liberation Serif", Georgia, "Times New Roman", serif;
+  --fuente-mono: "DejaVu Sans Mono", "Liberation Mono", "Courier New", monospace;
+
+  --t-hero: clamp(3.2rem, 8.2vw, 6rem);
+  --t-h1: clamp(2.6rem, 5.6vw, 4.2rem);
+  --t-h2: clamp(2rem, 3.8vw, 2.75rem);
+  --t-h3: clamp(1.3rem, 2vw, 1.6rem);
+  --t-cuerpo: clamp(1.05rem, 1.35vw, 1.2rem);
+  --t-menor: 0.95rem;
+  --t-mono: 0.78rem;
+
+  --ancho: 1280px;
+  --margen: clamp(20px, 4vw, 48px);
+  --radio: 2px;
+  --sombra: 6px 6px 0 rgba(18, 16, 14, 0.12);
+  --sombra-clara: 6px 6px 0 rgba(243, 238, 229, 0.12);
+  --transicion: 180ms ease;
+}

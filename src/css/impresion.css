@@ -1,0 +1,45 @@
+@media print {
+  @page { size: auto; margin: 16mm 14mm; }
+
+  html { scroll-behavior: auto; }
+  body { background: #FFFFFF !important; color: #000000 !important; font-size: 11pt; line-height: 1.45; }
+  body > header, body > footer, .saltar, .cabecera, .pie, .hero, .hero-sala, .hero-pagina,
+  .sala-lateral, .toc, .widget, .expediente-constructor, .foda-barra, .foda-meta, .foda-cuadrantes,
+  .foda-tows, .foda-plan, .foda-cierre, .foda-nota, .foda-advertencia, .foda-estado, .sim-acciones,
+  .ficha-acciones, .sim-botones, .maquina-lista, .fuentes-indice, .metodo-indice, .mapa-indice {
+    display: none !important;
+  }
+
+  body.imprimiendo > header, body.imprimiendo > footer, body.imprimiendo > .saltar { display: none !important; }
+  body.imprimiendo main > *:not(#expediente-impresion):not(#foda-impresion) { display: none !important; }
+  body.imprimiendo #expediente-impresion,
+  body.imprimiendo #foda-impresion {
+    display: block !important;
+    padding: 0;
+    background: #FFFFFF;
+    color: #000000;
+  }
+  #expediente-impresion:empty, #foda-impresion:empty { display: none !important; }
+
+  #expediente-impresion a, #foda-impresion a { color: #000000; text-decoration: none; }
+  #expediente-impresion .exp-bloque { break-inside: auto; border-bottom: 1pt solid #000; padding: 10pt 0; }
+  #expediente-impresion .exp-portada { break-after: page; }
+  #expediente-impresion .exp-sala, #expediente-impresion .exp-objecion { break-inside: avoid; }
+  #expediente-impresion h1 { font-size: 34pt; }
+  #expediente-impresion h2 { font-size: 18pt; }
+  #expediente-impresion h3 { font-size: 15pt; }
+  #expediente-impresion .exp-etiqueta { color: #A32617; }
+  #expediente-impresion .exp-nota { color: #444; font-size: 8pt; }
+  #expediente-impresion .exp-bib-grupo { break-inside: avoid; }
+  #expediente-impresion .exp-bib-grupo ul { font-size: 8.5pt; }
+  #expediente-impresion .exp-objecion li, #expediente-impresion .exp-bib li { overflow-wrap: anywhere; }
+  #expediente-impresion .lineas-notas { gap: 30pt; }
+  #expediente-impresion .lineas-notas span { border-bottom: 0.5pt solid #777; }
+
+  #foda-impresion h1 { font-size: 24pt; margin-bottom: 4pt; }
+  #foda-impresion h2 { font-size: 14pt; margin: 14pt 0 4pt; border-bottom: 1pt solid #000; padding-bottom: 2pt; }
+  #foda-impresion .foda-imp-etiqueta { color: #A32617; font-family: "DejaVu Sans Mono", monospace; font-size: 8pt; }
+  #foda-impresion p { margin: 0 0 6pt; }
+  #foda-impresion .foda-imp-lista { margin: 0 0 8pt; font-size: 10pt; }
+  #foda-impresion .foda-imp-meta { margin: 0 0 8pt; }
+  #foda-impresion .foda-imp-meta dt { font-family: "DejaVu Sans Mono", monospace; font-size: 7pt; }

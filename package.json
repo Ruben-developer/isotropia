@@ -1,0 +1,23 @@
+{
+  "name": "isotropia",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Isotropía: el expediente científico del anarquismo. Sitio estático sin rastreo, sin cookies y sin dependencias externas en tiempo de ejecución.",
+  "scripts": {
+    "validar": "node scripts/validar.mjs",
+    "check:js": "node scripts/validar.mjs --solo-js",
+    "html": "html-validate \"dist/**/*.html\"",
+    "build": "node scripts/build.mjs",
+    "build:beta": "node scripts/build.mjs --beta",
+    "servir": "python3 -m http.server 8000 --directory dist",
+    "dev": "npm run build:beta && wrangler dev --config wrangler.beta.jsonc",
+    "test": "npm run validar && npm run build && npm run html",
+    "deploy:beta": "npm run test && npm run build:beta && wrangler deploy --config wrangler.beta.jsonc",
+    "deploy": "npm run test && wrangler deploy"
+  },
+  "devDependencies": {
+    "html-validate": "^9.7.1",
+    "wrangler": "^4.158.0"
+  }
+}
