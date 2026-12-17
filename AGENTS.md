@@ -4,7 +4,7 @@
 
 **Isotropía** es un expediente divulgativo que presenta el caso científico del
 anarquismo con evidencia, fuentes y formatos dinámicos. Lema: «No hay centro.
-Hay evidencia.» Es un proyecto hermano de Contrapensar (ALC), no la revista.
+Hay evidencia.» Es un proyecto independiente.
 
 - **Producción:** <https://isotropia.antarquia.cl/> (`main`) — no desplegar sin
   aprobación explícita.
@@ -78,4 +78,4 @@ Las salas 02, 03, 05 y 07 están pendientes: enlazan al fragmento
 
 Actualiza `README.md`, `SECURITY.md` y `PENDIENTES.md` si cambia el modelo, las
 rutas, los datos o la seguridad. El detalle editorial extendido está en
-`contenido/` y en `/home/nbk/Documentos/ALC/Isotropía/`.
+`contenido/`.

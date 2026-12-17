@@ -1,7 +1,7 @@
 # Isotropía · Identidad visual y sistema de diseño
 
 **Tipo:** especificación visual para el sitio.
-**Versión:** 0.1 · 16 de diciembre de 2026 · ALC / Contrapensar.
+**Versión:** 0.1 · 16 de diciembre de 2026 · Isotropía.
 **Estado:** propuesta de trabajo. No construida.
 
 ---
@@ -22,7 +22,7 @@ El rojo no marca el centro. Marca **una dirección entre muchas**. La retícula 
 
 ## 2. Paleta
 
-La base viene de Contrapensar, para que Isotropía sea pariente y no copia.
+La paleta busca una lectura de cartel y de fuente, sin depender de identidades ajenas.
 
 | Token | Hex | Uso | Contraste sobre papel |
 |---|---|---|---|
@@ -543,4 +543,4 @@ El sello va en la esquina superior derecha, en mono, tamaño 12 px.
 
 ---
 
-*Esta especificación se apoya en `PLAN — Isotropía.md` §9 y en los tokens de Contrapensar (`Revista/_base.css`). Cualquier desviación se documenta acá antes de implementarse.*
+*Esta especificación se apoya en `PLAN — Isotropía.md` §9. Cualquier desviación se documenta acá antes de implementarse.*

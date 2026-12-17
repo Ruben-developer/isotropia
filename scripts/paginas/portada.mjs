@@ -273,7 +273,7 @@ function noSabemos() {
 function plantillasExpediente() {
   const portada = `<template id="tpl-portada">
   <section class="exp-bloque exp-portada">
-    <p class="exp-etiqueta">Expediente Isotropía · ALC / Contrapensar</p>
+    <p class="exp-etiqueta">Expediente Isotropía</p>
     <h1>El anarquismo tiene un caso.</h1>
     <p class="exp-grande">No hay centro. Hay evidencia.</p>
     <p><strong>Hipótesis:</strong> los sistemas complejos no necesitan un centro de mando para funcionar; muchas veces funcionan mejor sin él. Este expediente la examina por dominio: qué dice la evidencia, qué no dice, qué falta y qué nos haría cambiarla.</p>

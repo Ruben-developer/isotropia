@@ -50,7 +50,6 @@ export function paginaMetodo() {
     <a href="#linea-roja">Línea roja</a>
     <a href="#correcciones">Correcciones</a>
     <a href="#licencia">Licencia</a>
-    <a href="#casa">Contrapensar</a>
   </nav>
 
   <div class="metodo-cuerpo">
@@ -137,20 +136,12 @@ export function paginaMetodo() {
       </ul>
       <p>Hasta que la licencia se apruebe, los archivos la muestran como propuesta. Para usos puntuales, escribe a <a href="mailto:${SITIO.contacto}">${SITIO.contacto}</a>.</p>
     </section>
-
-    <section class="seccion metodo-seccion" id="casa">
-      <p class="etiqueta">La casa</p>
-      <h2>¿Qué es «Contrapensar»?</h2>
-      <p><strong>Contrapensar</strong> es la revista digital de la <strong>Asamblea Libertaria Cordillera</strong> (ALC). Isotropía es un proyecto hermano de la misma casa editorial, con identidad propia: no es la revista ni reproduce sus textos.</p>
-      <p>El pie de página lleva a esta explicación porque la revista todavía no tiene una dirección pública verificada. Mientras no la tenga, no inventamos un enlace: cuando esté confirmada, este enlace apuntará a ella y se anotará en las correcciones.</p>
-      <p>Isotropía se publica como sitio hermano, fuera del hub principal de Antarquia.</p>
-    </section>
   </div>
 </div>`;
 
   return documento({
     titulo: 'Método y línea roja',
-    descripcion: 'Método de Isotropía: cinco pasos, sellos de certeza A/B/C, regla de tres columnas, línea roja de contenidos, correcciones públicas, licencia propuesta y qué es Contrapensar.',
+    descripcion: 'Método de Isotropía: cinco pasos, sellos de certeza A/B/C, regla de tres columnas, línea roja de contenidos, correcciones públicas y licencia propuesta.',
     ruta: '/metodo/',
     cuerpo,
     bodyClass: 'pagina-metodo'

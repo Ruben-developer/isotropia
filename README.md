@@ -7,9 +7,9 @@ y todas las objeciones sobre la mesa. Presenta el caso con evidencia, fuentes
 citadas, límites explícitos y formatos que se pueden tocar: simulaciones,
 tablero de datos, máquina de objeciones y taller FODA separado del expediente.
 
-Proyecto de **ALC / Contrapensar**. Sitio estático pensado para Cloudflare
-Workers, sin backend, sin cookies, sin rastreo y sin dependencias externas en
-tiempo de ejecución.
+Proyecto independiente. Sitio estático pensado para Cloudflare Workers, sin
+backend, sin cookies, sin rastreo y sin dependencias externas en tiempo de
+ejecución.
 
 **Estado:** **en producción** en <https://isotropia.antarquia.cl/> (Cloudflare
 Workers, rama `main`). Beta en <https://isotropia-beta.antarquia.cl/> (rama
@@ -31,7 +31,7 @@ Rutas públicas:
 | `/caso/cybersyn/` | Caso Cybersyn con sus alcances y límites (simulación de siete sillas) |
 | `/taller/` | Taller FODA de una página, separado del expediente; estado en memoria y exportación local |
 | `/fuentes/` | Bibliografía compilada con anclas estables |
-| `/metodo/` | Método, sellos A/B/C, línea roja, correcciones, licencia propuesta y qué es Contrapensar |
+| `/metodo/` | Método, sellos A/B/C, línea roja, correcciones y licencia propuesta |
 | `404.html` | Página no encontrada |
 
 Las salas 02, 03, 05 y 07 están pendientes y enlazan al fragmento

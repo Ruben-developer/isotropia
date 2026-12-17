@@ -5,9 +5,6 @@
 - [ ] **Licencia definitiva:** confirmar la propuesta (contenido CC BY-SA 4.0,
       código MIT). Mientras tanto el sitio la muestra como «propuesta en
       revisión».
-- [ ] **Enlace de Contrapensar:** el pie enlaza a `/metodo/#casa` porque no hay
-      una URL oficial verificada de Contrapensar. Confirmar la URL y decidir si
-      se actualiza el enlace del pie.
 - [ ] **Salas pendientes:** 02, 03, 05 y 07 solo tienen ficha en `/mapa/`
       (`#sala-02`, `#sala-03`, `#sala-05`, `#sala-07`) y enlaces a esos
       fragmentos. Faltan textos, dinámicas y páginas propias.

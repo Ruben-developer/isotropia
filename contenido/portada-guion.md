@@ -1,7 +1,7 @@
 # Isotropía · Guion de portada
 
 **Tipo:** guion de contenido y jerarquía para la página de entrada.
-**Versión:** 0.1 · 16 de diciembre de 2026 · ALC / Contrapensar.
+**Versión:** 0.1 · 16 de diciembre de 2026 · Isotropía.
 **Estado:** borrador editorial. No construido.
 
 ---
@@ -398,8 +398,8 @@ Fondo papel. Un diagrama de isotropía: muchas flechas rojas y negras saliendo d
 **Bloque de marca:**
 ISOTROPÍA · El centro está en todas partes.
 
-**Bloque de casa:**
-Un proyecto de la Asamblea Libertaria Cordillera. Parte de Antarquia, fuera del hub principal.
+**Bloque de proyecto:**
+Isotropía es un expediente independiente sobre evidencia, fuentes y organización sin centro. Publicado bajo el paraguas de Antarquia.
 
 **Bloque de licencia:**
 Contenido: CC BY-SA 4.0 · Código: MIT · Datos: según fuente.
@@ -411,7 +411,6 @@ Sin cookies. Sin analytics de terceros. Sin fuentes externas. Sin publicidad.
 - Correcciones y changelog
 - Línea roja y método
 - Contacto
-- Contrapensar
 
 **Línea roja (extracto):**
 > Análisis, historia y evidencia. Nada de contenido operativo, objetivos, armas, sabotaje ni datos personales. La seguridad se trata como cuidado, no como clandestinidad.

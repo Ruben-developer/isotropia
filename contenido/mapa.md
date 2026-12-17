@@ -2,7 +2,7 @@
 ## Las siete salas, el epílogo y sus pruebas
 
 **Documento de trabajo para el contenido del sitio.**
-Versión 0.1 · 16 de diciembre de 2026 · ALC / Contrapensar
+Versión 0.1 · 16 de diciembre de 2026 · Isotropía
 
 ---
 

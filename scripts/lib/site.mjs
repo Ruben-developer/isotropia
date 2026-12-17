@@ -312,9 +312,9 @@ function pie() {
         <p class="pie-linea">No hay centro. Hay evidencia.</p>
       </div>
       <div>
-        <p class="etiqueta etiqueta--clara">La casa</p>
-        <p>Un proyecto de la Asamblea Libertaria Cordillera. Parte de Antarquia, fuera del hub principal.</p>
-        <p class="pie-nota">Publicado como sitio hermano, con identidad propia.</p>
+        <p class="etiqueta etiqueta--clara">El proyecto</p>
+        <p>Isotropía es un expediente independiente sobre evidencia, fuentes y organización sin centro. Publicado bajo el paraguas de Antarquia.</p>
+        <p class="pie-nota">Sitio estático, sin backend ni dependencias externas.</p>
       </div>
       <div>
         <p class="etiqueta etiqueta--clara">Licencia</p>
@@ -328,11 +328,10 @@ function pie() {
         <a href="/metodo/#correcciones">Correcciones y changelog</a>
         <a href="/metodo/">Línea roja y método</a>
         <a href="mailto:${SITIO.contacto}">Contacto</a>
-        <a href="/metodo/#casa">Contrapensar</a>
       </nav>
     </div>
     <p class="pie-rojo"><strong>Línea roja:</strong> Análisis, historia y evidencia. Nada de contenido operativo, objetivos, armas, sabotaje ni datos personales. La seguridad se trata como cuidado, no como clandestinidad.</p>
-    <p class="pie-final">© 2026 Asamblea Libertaria Cordillera · Isotropía · Hecho en Chile · Sin cookies, sin rastreo, sin publicidad.</p>
+    <p class="pie-final">© 2026 Isotropía · Hecho en Chile · Sin cookies, sin rastreo, sin publicidad.</p>
   </div>
 </footer>`;
 }

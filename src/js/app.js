@@ -333,7 +333,7 @@ function initExpediente() {
     ctx.font = '700 30px "DejaVu Sans Mono", "Liberation Mono", monospace';
     ctx.fillText('ISOTROPIA.ANTARQUIA.CL', 84, 1492);
     ctx.font = '500 23px "DejaVu Sans Mono", "Liberation Mono", monospace';
-    ctx.fillText('ALC / CONTRAPENSAR · SIN COOKIES · SIN RASTREO', 84, 1528);
+    ctx.fillText('ISOTROPÍA · SIN COOKIES · SIN RASTREO', 84, 1528);
     // descarga
     if (canvas.toBlob) {
       canvas.toBlob((blob) => {
