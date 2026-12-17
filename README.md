@@ -11,10 +11,11 @@ Proyecto de **ALC / Contrapensar**. Sitio estático pensado para Cloudflare
 Workers, sin backend, sin cookies, sin rastreo y sin dependencias externas en
 tiempo de ejecución.
 
-**Estado:** beta local (`dist/` se genera con `noindex`). Aún no hay despliegue
-ni aprobación para publicar.
+**Estado:** **en producción** en <https://isotropia.antarquia.cl/> (Cloudflare
+Workers, rama `main`). Beta en <https://isotropia-beta.antarquia.cl/> (rama
+`develop`, `noindex, nofollow`).
 
-## Qué contiene la beta
+## Qué contiene el sitio
 
 Rutas públicas:
 

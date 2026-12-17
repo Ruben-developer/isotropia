@@ -46,17 +46,22 @@
 
 ## Operación
 
-- [ ] **Aprobación para beta:** crear/verificar el registro de Cloudflare y
-      desplegar `isotropia-beta.antarquia.cl` solo con aprobación explícita
-      (`workflow_dispatch` en `deploy-beta.yml` o `npm run deploy:beta`).
-- [ ] **Aprobación para producción:** no tocar `main` ni desplegar
-      `isotropia.antarquia.cl` sin pedido explícito posterior.
-- [ ] **Configurar secretos** `CLOUDFLARE_API_TOKEN` y
-      `CLOUDFLARE_ACCOUNT_ID` en GitHub si se habilitan los despliegues
-      manuales.
-- [ ] **Robots de Cloudflare:** revisar el *Managed robots.txt* de Cloudflare
-      en beta; la beta depende de `X-Robots-Tag: noindex, nofollow` y del
-      `robots.txt` cerrado generado por `build:beta`.
+- [x] **Producción:** `isotropia.antarquia.cl` desplegado el 2026-12-17 desde
+      `main` con `deploy-workers.yml` (Cloudflare Workers). Verificados DNS,
+      HTTPS, CSP/cabeceras, 12 rutas, 404 real, `robots.txt` y `sitemap.xml`.
+- [x] **Secretos de GitHub:** `CLOUDFLARE_API_TOKEN` y
+      `CLOUDFLARE_ACCOUNT_ID` configurados en `Ruben-developer/isotropia`.
+- [ ] **Beta:** desplegar `isotropia-beta.antarquia.cl` solo con aprobación
+      explícita (`workflow_dispatch` en `deploy-beta.yml` o
+      `npm run deploy:beta`).
+- [ ] **Beacon de Cloudflare:** la zona tiene RUM activo e inyecta
+      `static.cloudflareinsights.com/beacon.min.js`; la CSP lo bloquea y no
+      carga, pero deja un error de consola por página. Decidir si se desactiva
+      RUM en la zona (afecta a todos los subdominios) o se mantiene bloqueado.
+- [ ] **Robots de Cloudflare:** el *Managed robots.txt* de la zona antepone
+      reglas de Cloudflare al `robots.txt` del sitio; permite búsqueda y
+      bloquea entrenamiento de IA. Revisar si ese comportamiento es el
+      deseado.
 - [ ] **Protección de ramas y CI:** exigir CI en `develop` y revisar permisos
       antes de abrir el repositorio.
 - [ ] **Rotar tokens** si se comparten con otros proyectos de Antarquia.
